@@ -50,11 +50,8 @@ backend/.venv/
 *.pyc
 backend/*.db
 backend/build/
-.env
 
 # ---- Secretos y datos locales (no versionar ni distribuir) ----
-**/.env
-**/.env.*
 !**/.env.example
 *.db
 *.sqlite
@@ -65,3 +62,5 @@ android/local.properties
 *.keystore
 backend/.pytest_cache/
 .claude/settings.local.json
+config.bat
+node_modules

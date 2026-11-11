@@ -14,6 +14,8 @@ from .errors import register_exception_handlers
 from .rate_limit import limiter
 from .routes import auth, climate, history, recommend
 
+import utils.transport
+import utils.session
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 logger = logging.getLogger("agrosmart")
 settings = get_settings()
